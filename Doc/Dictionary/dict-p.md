@@ -444,7 +444,7 @@
   - vol7-06 / 주요 단어
 - 상태: draft
 
-### phần trăm | [fən˨˩ ṯam˧]
+### phần trăm | [fən˨˩ tɕam˧]
 - 품사: 명사
 - 뜻:
   1. 퍼센트
@@ -553,7 +553,7 @@
   - vol6-08 / 묶음 단어 2
 - 상태: draft
 
-### phát triển | [faːt˧˥ ṯiən˧˩˨]
+### phát triển | [faːt˧˥ tɕiən˧˩˨]
 - 품사: 동사
 - 뜻:
   1. 발전하다, 개발하다
@@ -768,7 +768,7 @@
   - vol2-01 / 묶음 단어 2
 - 상태: draft
 
-### phiền anh kiểm tra | [fiən˨˩ aɲ˧ kiəm˧˩˨ ṯaː˨˩]
+### phiền anh kiểm tra | [fiən˨˩ aɲ˧ kiəm˧˩˨ tɕaː˧]
 - 품사: 표현
 - 뜻:
   1. 확인해 주세요
@@ -776,7 +776,7 @@
   - vol2-03 / 묶음 단어 2
 - 상태: draft
 
-### phiền chị kiểm tra | [fiən˨˩ ci˨˩ˀ kiəm˧˩˨ ṯaː˨˩]
+### phiền chị kiểm tra | [fiən˨˩ ci˨˩ˀ kiəm˧˩˨ tɕaː˧]
 - 품사: 표현
 - 뜻:
   1. 확인해 주세요
@@ -1267,7 +1267,7 @@
   - vol1-12 / 묶음 단어 1
 - 상태: draft
 
-### phụ trách | [fu˨˩ˀ ṯajk˧˥]
+### phụ trách | [fu˨˩ˀ tɕajk˧˥]
 - 품사: 동사
 - 뜻:
   1. 담당하다

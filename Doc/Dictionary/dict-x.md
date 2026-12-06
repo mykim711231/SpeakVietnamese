@@ -777,7 +777,7 @@
   - vol7-10 / 묶음 단어 2
 - 상태: draft
 
-### xin trình hộ chiếu | [sin˧ ṯiɲ˨˩ ho˨˩ˀ ciəw˧˥]
+### xin trình hộ chiếu | [sin˧ tɕiɲ˨˩ ho˨˩ˀ ciəw˧˥]
 - 품사: 표현
 - 뜻:
   1. 여권을 제시합니다
@@ -785,7 +785,7 @@
   - vol2-04 / 묶음 단어 2
 - 상태: draft
 
-### xin trình thẻ | [sin˧ ṯiɲ˨˩ tʰɛ˧˩˨]
+### xin trình thẻ | [sin˧ tɕiɲ˨˩ tʰɛ˧˩˨]
 - 품사: 표현
 - 뜻:
   1. 탑승권을 제시해 주세요
@@ -954,7 +954,7 @@
   - vol8-17 / 응용 대화 1
 - 상태: draft
 
-### xuất trình | [swət˧˥ ṯiɲ˨˩]
+### xuất trình | [swət˧˥ tɕiɲ˨˩]
 - 품사: 동사
 - 뜻:
   1. 제시하다
